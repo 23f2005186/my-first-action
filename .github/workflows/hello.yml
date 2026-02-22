@@ -1,0 +1,16 @@
+name: My First Action  # Workflow name (shows in Actions tab)
+
+on: [push]  # Triggers on any push to repo
+
+jobs:
+  test:
+    runs-on: ubuntu-latest  # Free GitHub server (runner)
+    steps:
+      - name: Checkout code  # Step 1: Grab your repo files
+        uses: actions/checkout@v4  # Reusable action from GitHub
+
+      - name: 23f2005186@ds.study.iitm.ac.in  # REQUIRED: Your email in step name
+        run: echo "Hello from my custom action step!"  # Simple command
+
+      - name: List files  # Bonus step: Show what happened
+        run: ls -la
